@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const GOOGLE_REVIEWS_URL =
-  "https://www.google.com/search?q=RENTSUREANDCO+reviews";
+  "https://www.google.com/search?q=RENTSUREANDCO.+reviews";
 
 const TICKER_ITEMS = [
   "Property Management",
@@ -11,7 +11,7 @@ const TICKER_ITEMS = [
   "Property Inspection",
   "Renovation & Restoration",
   "Property Sale",
-  "RENTSUREANDCO · Pune",
+  "RENTSUREANDCO. · Pune",
 ];
 
 const SERVICES = [
@@ -245,7 +245,7 @@ export default function Home() {
               </h2>
               <div className="solution-body">
                 <p>
-                  RENTSUREANDCO takes complete operational ownership of your
+                  RENTSUREANDCO. takes complete operational ownership of your
                   property — from finding the right tenant to collecting rent and handling
                   maintenance.
                 </p>
@@ -366,10 +366,11 @@ export default function Home() {
             <div className="testi-card">
               <span className="testi-open-quote">"</span>
               <p className="testi-text">
-                Tenant onboarding, paperwork and communication were handled end-to-end. The
-                process felt professional.
+                Excellent experience managing our property remotely. Professional, responsive,
+                and always willing to go the extra mile. RentSure & Co. made the entire process
+                smooth and stress-free
               </p>
-              <div className="testi-author">Property Owner · Singapore</div>
+              <div className="testi-author">Property Owner · Canada</div>
             </div>
             <div className="testi-card">
               <span className="testi-open-quote">"</span>
@@ -469,8 +470,8 @@ export default function Home() {
               <div className="contact-row">
                 <span className="contact-row-label">Phone</span>
                 <span className="contact-row-val">
-                  <a href="tel:+919730086390" className="text-black underline-offset-2 hover:underline">
-                    +91 97300 86390
+                  <a href="tel:+919699506390" className="text-black underline-offset-2 hover:underline">
+                    +91-9699506390
                   </a>
                 </span>
               </div>
@@ -493,7 +494,7 @@ export default function Home() {
         <div className="footer-grid">
           <div className="footer-brand">
             <span className="footer-logo">
-              RENTSURE<span>ANDCO</span>
+              RENTSURE<span>ANDCO.</span>
             </span>
             <p>
               Professional property management for owners who want visibility and peace of

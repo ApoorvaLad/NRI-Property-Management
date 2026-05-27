@@ -3,12 +3,12 @@ import RevealOnScroll from "../../components/reveal-on-scroll";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Learn about RENTSUREANDCO",
+  description: "Learn about RENTSUREANDCO.",
 };
 
 export default function AboutPage() {
   const googleReviewsUrl =
-    "https://www.google.com/search?q=RENTSUREANDCO+reviews";
+    "https://www.google.com/search?q=RENTSUREANDCO.+reviews";
 
   const featuredReviews = [
     {
@@ -17,9 +17,9 @@ export default function AboutPage() {
         "The property was tenanted quickly and monthly updates are always clear. We finally have peace of mind.",
     },
     {
-      name: "Property Owner · Singapore",
+      name: "Property Owner · Canada",
       review:
-        "Tenant onboarding, paperwork and communication were handled end-to-end. The process felt professional.",
+        "Excellent experience managing our property remotely. Professional, responsive, and always willing to go the extra mile. RentSure & Co. made the entire process smooth and stress-free",
     },
     {
       name: "Property Owner · United Kingdom",

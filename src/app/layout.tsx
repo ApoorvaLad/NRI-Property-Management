@@ -40,7 +40,7 @@ export default function RootLayout({
           <div className="site-topbar-inner">
             <div className="site-topbar-left">
               <a href="mailto:enquire@rentsureandco.com">enquire@rentsureandco.com</a>
-              <a href="tel:+919730086390">+91 97300 86390</a>
+              <a href="tel:+919699506390">+91-9699506390</a>
             </div>
             <div className="site-topbar-right">
               <a href="#" aria-label="Instagram">
@@ -69,7 +69,7 @@ export default function RootLayout({
         </div>
         <nav className="site-nav">
           <Link href="/" className="site-nav-logo">
-            RENTSURE<span>ANDCO</span>
+            RENTSURE<span>ANDCO.</span>
           </Link>
           <ul className="site-nav-links">
             <li>
