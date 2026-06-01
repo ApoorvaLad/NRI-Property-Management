@@ -2,9 +2,6 @@
 
 import { useEffect } from "react";
 
-const GOOGLE_REVIEWS_URL =
-  "https://www.google.com/search?q=RENTSUREANDCO.+reviews";
-
 const TICKER_ITEMS = [
   "Property Management",
   "Tenant Search",
@@ -338,8 +335,8 @@ export default function Home() {
                 this service to make ownership smooth, visible, and professional.
               </p>
               <p>
-                <strong>Founded by Aniket Lad.</strong> We bring operations-first discipline,
-                clear communication, and structured execution to property management.
+                We bring operations-first discipline, clear communication, and structured
+                execution to property management.
               </p>
             </div>
           </div>
@@ -380,15 +377,6 @@ export default function Home() {
               </p>
               <div className="testi-author">Property Owner · United Kingdom</div>
             </div>
-          </div>
-          <div className="google-bar reveal">
-            <div className="google-bar-left">
-              <h4>Rated by happy clients on Google</h4>
-              <p>Check public reviews before you decide</p>
-            </div>
-            <a href={GOOGLE_REVIEWS_URL} className="btn-ghost" target="_blank" rel="noreferrer">
-              View Google Reviews
-            </a>
           </div>
         </div>
       </section>
@@ -600,8 +588,7 @@ export default function Home() {
         }
         .btn-primary,
         .btn-secondary,
-        .btn-white,
-        .btn-ghost {
+        .btn-white {
           text-decoration: none;
           display: inline-block;
         }
@@ -917,22 +904,6 @@ export default function Home() {
           text-transform: uppercase;
           letter-spacing: 0.08em;
         }
-        .google-bar {
-          background: #0d0d0c;
-          padding: 24px 36px;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-        }
-        .btn-ghost {
-          font-size: 11px;
-          font-weight: 600;
-          letter-spacing: 0.1em;
-          text-transform: uppercase;
-          color: var(--red);
-          border: 1px solid #2a2a28;
-          padding: 11px 24px;
-        }
         .cta-band {
           background: var(--red);
           padding: 88px 60px;
@@ -1133,11 +1104,6 @@ export default function Home() {
           .cta-band {
             grid-template-columns: 1fr;
             gap: 28px;
-          }
-          .google-bar {
-            flex-direction: column;
-            gap: 16px;
-            text-align: center;
           }
           .footer {
             padding-left: 24px;

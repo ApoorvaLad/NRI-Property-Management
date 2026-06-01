@@ -7,9 +7,6 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  const googleReviewsUrl =
-    "https://www.google.com/search?q=RENTSUREANDCO.+reviews";
-
   const featuredReviews = [
     {
       name: "Property Owner · Dubai",
@@ -47,12 +44,6 @@ export default function AboutPage() {
             </p>
           </RevealOnScroll>
           <RevealOnScroll delayMs={100}>
-            <p className="mt-5 text-base leading-8 text-foreground/80">
-              Our firm was founded by{" "}
-              <span className="font-semibold text-black">Aniket Lad</span>.
-            </p>
-          </RevealOnScroll>
-          <RevealOnScroll delayMs={140}>
             <p className="mt-5 text-base leading-8 text-foreground/80">
               We bring the same rigor we learned in logistics and operations
               management - running complex processes on schedule, with clear
@@ -128,27 +119,6 @@ export default function AboutPage() {
             </RevealOnScroll>
           ))}
         </div>
-
-        <RevealOnScroll delayMs={340}>
-          <div className="mt-[2px] flex flex-col items-start gap-4 border-t border-[#1e1e1c] bg-[#0d0d0c] p-6 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="text-sm text-[#666560]">
-                Rated by happy clients on Google
-              </p>
-              <p className="mt-1 text-[11px] tracking-[0.04em] text-[#3a3936]">
-                Check public reviews before you decide
-              </p>
-            </div>
-            <a
-              href={googleReviewsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex h-10 items-center justify-center border border-[#2a2a28] px-5 text-[11px] font-semibold uppercase tracking-[0.1em] text-red-600 no-underline transition-colors hover:border-red-600 hover:bg-red-600/10"
-            >
-              View Google Reviews
-            </a>
-          </div>
-        </RevealOnScroll>
       </section>
     </div>
   );
